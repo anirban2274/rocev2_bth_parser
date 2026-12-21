@@ -1,0 +1,16 @@
+Packet 1: 10.0.0.1 -> 10.0.0.2 | ECN_CE=false | OpCode=0x0A | P_Key=0xFFFF | DestQP=0x001234 | PSN=0x000100
+Packet 2: 10.0.0.1 -> 10.0.0.2 | ECN_CE=false | OpCode=0x0A | P_Key=0xFFFF | DestQP=0x001234 | PSN=0x000101
+Packet 4: 10.0.0.1 -> 10.0.0.2 | ECN_CE=true | OpCode=0x0A | P_Key=0xFFFF | DestQP=0x001234 | PSN=0x000105
+Packet 5: 10.0.0.3 -> 10.0.0.4 | ECN_CE=false | OpCode=0x04 | P_Key=0x8001 | DestQP=0xABCDEF | PSN=0xFFFFFE
+Packet 7: 10.0.0.3 -> 10.0.0.4 | ECN_CE=true | OpCode=0x04 | P_Key=0x8001 | DestQP=0xABCDEF | PSN=0xFFFFFF
+Packet 9: 10.0.0.3 -> 10.0.0.4 | ECN_CE=false | OpCode=0x04 | P_Key=0x8001 | DestQP=0xABCDEF | PSN=0x000000
+Packet 10: 10.0.1.10 -> 10.0.1.11 | ECN_CE=false | OpCode=0x0C | P_Key=0xFFFF | DestQP=0x005678 | PSN=0x000010
+Packet 12: 10.0.1.10 -> 10.0.1.11 | ECN_CE=true | OpCode=0x0C | P_Key=0xFFFF | DestQP=0x005678 | PSN=0x000011
+Packet 14: 10.0.1.10 -> 10.0.1.11 | ECN_CE=false | OpCode=0x0C | P_Key=0xFFFF | DestQP=0x005678 | PSN=0x000012
+Packet 15: 10.0.0.1 -> 10.0.0.2 | ECN_CE=false | OpCode=0x0A | P_Key=0xFFFF | DestQP=0x001234 | PSN=0x000106
+
+Summary
+-------
+Total frames read: 15
+Valid RoCEv2 packets parsed: 10
+Skipped/malformed frames: 5
